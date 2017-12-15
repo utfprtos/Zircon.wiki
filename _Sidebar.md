@@ -6,6 +6,6 @@
 
 ## Inglês
    1. Intro
-   2. Devlopment Envoirment
-   3. Documentação
-   4. Exemplos
+   2. Development Environment
+   3. Documents
+   4. Examples
