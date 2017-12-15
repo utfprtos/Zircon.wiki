@@ -2,7 +2,7 @@
 
 ***
 ## Portugês
-**O utfpRTOS é um sistema operacional em tempo real com propósitos educativos.**
+**utfpRTOS é um sistema operacional em tempo real com propósitos educativos.**
    1. Introdução
    2. Ambiente de Desenvolviento
    3. Documentação
