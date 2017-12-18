@@ -5,7 +5,7 @@
    4. [Exemplos](4.-Exemplos)
    5. [Equipe](5.-Equipe)
 
-## Inglês
+## English
    1. [Intro](1.-Intro)
    2. [Development Environment](2.-Development-Environment)
    3. [Documents](3.-Documents)
